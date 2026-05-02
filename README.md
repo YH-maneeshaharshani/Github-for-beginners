@@ -22,6 +22,7 @@ Welcome to the **GitHub for Beginners** practice repository! This repo is design
 
 ## Prerequisites
 
+
 Before you begin, make sure you have the following installed. For detailed installation instructions, see [Prerequisites – GitHub 101 (For Beginners).pdf](docs/Prerequisites%20–%20GitHub%20101%20(For%20Beginners).pdf)
 
 ### 1. Install Git
@@ -288,5 +289,13 @@ Follow me on social media for updates and more learning resources:
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white&style=for-the-badge)](https://instagram.com/thenisals)
 
 **Happy Learning! 🎉**
+## 🌐 Connect with Me
+[LinkedIn Profile](https://www.linkedin.com/in/maneesha-harshani-5ab7bb36a/)
+
+## 🏅 My Completion Badge
+![Completion Badge](https://github.com/nisalgunawardhana/Github-for-beginners/raw/main/images/badge.png)
+
+
 
 Remember: Making mistakes is part of learning. Don't be afraid to experiment and try new things!
+
